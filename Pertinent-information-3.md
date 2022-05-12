@@ -9,6 +9,8 @@ Image: https://content.instructables.com/ORIG/FZL/IF6N/K4K1LHQV/FZLIF6NK4K1LHQV.
 
 ![img](https://content.instructables.com/ORIG/FZL/IF6N/K4K1LHQV/FZLIF6NK4K1LHQV.jpg?auto=webp&fit=bounds&frame=1&height=1024)
 
+![img2](https://i.ytimg.com/vi/C3cckUkZVhg/maxresdefault.jpg)
+
 Components: 1. Sprocket ,chain, and the main technical parts.
                
 
