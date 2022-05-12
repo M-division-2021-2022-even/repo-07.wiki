@@ -1,1 +1,0 @@
-![ NEW MODEL](http://cdn.home-designing.com/wp-content/uploads/2016/12/sands-of-time-hourglass-desk-clock-600x413.jpg)
