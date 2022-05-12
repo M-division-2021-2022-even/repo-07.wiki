@@ -3,8 +3,8 @@ Name: Aakash Jain
 Title: 1.)Wall Clock from Sprocket and Chain
        2.)Ball clock
 
-Link:   https://youtu.be/VC4trU-KXps
-        https://youtu.be/r3Faj1h3iq4
+Link:   1. https://youtu.be/VC4trU-KXps
+        2. https://youtu.be/r3Faj1h3iq4
 
 Image: https://content.instructables.com/ORIG/FZL/IF6N/K4K1LHQV/FZLIF6NK4K1LHQV.jpg?auto=webp&fit=bounds&frame=1&height=1024
 
