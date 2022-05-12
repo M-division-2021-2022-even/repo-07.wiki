@@ -15,9 +15,9 @@ Components: 1. Sprocket ,chain, and the main technical parts.
 
 ![img2](https://i.ytimg.com/vi/C3cckUkZVhg/maxresdefault.jpg)
 
-Main Components: Balls, Rotating arm with motor.
+Main Components: Metal Balls, Rotating arm with motor.
 
-Working: Once every minute the arm from the back rotates  which drops the ball from the top so that it rolls down and settle down in an appropriate position. Their are three pipelines for hour, minute.
+Working: Once every minute the arm from the back rotates  which drops the ball from the top so that it rolls down and settle down in an appropriate position. Their are three pipelines one for hour, and rest two minute as shown in figure and in video.
 
                
 
