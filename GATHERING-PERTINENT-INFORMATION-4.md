@@ -14,7 +14,7 @@ The clock is one of the oldest human inventions which is used to measure the int
 |3.|Bridge|Brass plate fixed on the main plate by two or more pins and screws. Between the bridge and the plate the wheels and staffs are turning.|https://www.cse.iitk.ac.in/users/amit/courses/371/pagar/index.html|
 |4.|Escapement wheel|The escapement wheel and the lever build the escapement. It is the last wheel in the gear-train.|https://www.cse.iitk.ac.in/users/amit/courses/371/pagar/index.html|
 
-## REFERENCE:
+## REFERENCES:
 
 https://www.cse.iitk.ac.in/users/amit/courses/371/pagar/clock/components/camera/mvc-001s.jpg
 
