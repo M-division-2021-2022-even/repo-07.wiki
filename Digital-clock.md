@@ -1,1 +1,0 @@
-https://electronics.howstuffworks.com/gadgets/clocks-watches
