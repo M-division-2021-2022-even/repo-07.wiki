@@ -1,1 +1,0 @@
-![model 4](http://cdn.home-designing.com/wp-content/uploads/2016/12/wooden-rotary-desk-clock-600x534.jpg)
