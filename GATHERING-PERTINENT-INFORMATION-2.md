@@ -14,7 +14,7 @@ At it's core a split flap display has a motor connected to a spool that has a bu
 * pins
 
 ##Mechanism/Principles involved:
- Battery powers the stepper motor which push the card front and is controlled by Arduino.  
+*  Battery powers the stepper motor which push the card front and is controlled by Arduino.  
 
 ## Modifications: 
 * Instead of using normal style of numbers we can use innovative styles.
