@@ -1,6 +1,6 @@
 # FLIP CLOCK
 ## INTRODUCTION
- flip clock  is an electromechanical, digital time keeping device with the time indicated by numbers that are sequentially revealed by a split-flap display. 
+ Flip clock  is an electromechanical, digital time keeping device with the time indicated by numbers that are sequentially revealed by a split-flap display. 
 ## WORKING
 THE Electric motor TUrns two sets of wheels continuously via a reduction gear train: the faster at a rate of 1 revolution per hour, the slower at a rate of 1 revolution per 24 hours. The wheels move continuously, not in steps.
  The faster wheel will have 12cards/papers slower wheel will have 60 cards/papers.
