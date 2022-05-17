@@ -28,6 +28,23 @@ Working: Once every minute the arm from the back rotates  which drops the ball f
 ![img clock](https://user-images.githubusercontent.com/105038163/168720350-108ab3c6-e0e6-41d0-b3d3-a8691f3ed24d.png)
 
 
-
+Components:Materials needed:
+Arduino NANO
+Red LEDs 
+Green LEDs 
+yellow LEDs 
+Blue LED 
+270 ohm Resistors 
+2.2K ohm Resistors 
+100 ohm Resistor 
+VS1838B 38KHz IR Receiver Sensor 
+WSH/W130 Hall Sensor 
+15 pin female header connectors 
+4 pin male header connector 
+3.7V Battery 
+ON OFF Switch 
+PCB
+Magnet
+DC Motor
 
 
