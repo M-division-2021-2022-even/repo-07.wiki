@@ -36,8 +36,9 @@
 
 ***
 
-![2022-05-17 (2)](https://user-images.githubusercontent.com/105038163/168720322-330cc7f0-58e0-44fd-853b-c3254de81c15.png)
-![img clock](https://user-images.githubusercontent.com/105038163/168720350-108ab3c6-e0e6-41d0-b3d3-a8691f3ed24d.png)
+![2022-05-17 (3)](https://user-images.githubusercontent.com/105038163/168782260-986c84a4-111f-4b9e-a93d-906c56f3d8bd.png)
+
+![img clock](https://user-images.githubusercontent.com/105038163/168782312-e4376b3b-75f3-484c-ae77-91eadafbd4a0.png)
 
 
 ## Components:
