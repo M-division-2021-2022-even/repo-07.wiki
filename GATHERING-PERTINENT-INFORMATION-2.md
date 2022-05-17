@@ -6,7 +6,7 @@ Title: 1.)Wall Clock from Sprocket and Chain
 
 Link:   1. https://youtu.be/VC4trU-KXps
         2. https://youtu.be/r3Faj1h3iq4
-        3. https://youtu.be/mqAh5nV1zAw
+        
 
 Image: https://content.instructables.com/ORIG/FZL/IF6N/K4K1LHQV/FZLIF6NK4K1LHQV.jpg?auto=webp&fit=bounds&frame=1&height=1024
 
@@ -34,15 +34,9 @@ Red LEDs
 Green LEDs 
 yellow LEDs 
 Blue LED 
-270 ohm Resistors 
-2.2K ohm Resistors 
-100 ohm Resistor 
-VS1838B 38KHz IR Receiver Sensor 
-WSH/W130 Hall Sensor 
-15 pin female header connectors 
-4 pin male header connector 
-3.7V Battery 
-ON OFF Switch 
+Resistors 
+Battery 
+Switch 
 PCB
 Magnet
 DC Motor
