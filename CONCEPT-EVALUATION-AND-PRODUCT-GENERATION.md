@@ -18,8 +18,8 @@
 ||Probability|-5|Difficult to handle and carry|
 ||Use of standard parts|6|Thickbasement slab ,metal load , spring is used.|
 ||Cost|5|Budget friendly|
-|2|Safety|0|
-||Ease to use|16|
+|2|Safety|0|No risk of hurting to user|
+||Ease to use|16|Ease and convenient to use|
 ||Probability|5|
 ||Use of standard parts|6|
 ||Cost|-5|
