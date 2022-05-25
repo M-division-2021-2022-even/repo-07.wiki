@@ -20,16 +20,16 @@
 ||Cost|5|Budget friendly|
 |2|Safety|0|No risk of hurting to user|
 ||Ease to use|16|Ease and convenient to use|
-||Probability|5|
-||Use of standard parts|6|
-||Cost|-5|
-|3|Safety|
-||Ease to use|
-||Probability|
-||Use of standard parts|
-||Cost|
-|4|Safety|
-||Ease to use|
-||Probability|
-||Use of standard parts|
-||Cost|
+||Probability|5|Much easier to carry|
+||Use of standard parts|6|Heavy metal and spring is used|
+||Cost|-5|A Bit costly|
+|3|Safety|Datum||
+||Ease to use| Datum||
+||Probability| Datum||
+||Use of standard parts| Datum||
+||Cost| Datum||
+|4|Safety|0|Safe to handle|
+||Ease to use|-8|It is difficult to put the required pressure|
+||Probability|5|Easily portable|
+||Use of standard parts|-6|Only handle is used|
+||Cost|-10|Most Costly|
