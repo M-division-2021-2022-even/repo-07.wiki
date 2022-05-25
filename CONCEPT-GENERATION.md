@@ -28,3 +28,8 @@ Design 1:
 
 ![Guru](https://user-images.githubusercontent.com/105168577/170175183-515592d9-30ab-4067-adbd-f12cb767bdf2.jpg)
 
+Design 2:
+
+![HRH](https://user-images.githubusercontent.com/105168577/170175287-487ea240-0d4f-4839-b74c-29508589f661.jpg)
+
+
