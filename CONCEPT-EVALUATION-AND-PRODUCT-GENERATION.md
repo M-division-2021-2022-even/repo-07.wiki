@@ -33,3 +33,29 @@
 ||Probability|5|Easily portable|
 ||Use of standard parts|-6|Only handle is used|
 ||Cost|-10|Most Costly|
+
+# 5.2 Selected Design
+## 5.3 Product Architecture
+# 5.4 Function Clustering
+# 5.5 Interaction between subsystems
+|SI.no | SubSystem|
+|--|------|
+|1||
+|2||
+|3||
+|Subsystem1|Subsystem2|SubSystem3|
+|---------|-----------|-----|
+|Spatial|||
+|Data|||
+|Material|||
+|Subsystem1|Subsystem2|SubSystem3|
+|---------|-----------|-----|
+|Spatial|||
+|Data|||
+|Material|||
+|Subsystem1|Subsystem2|SubSystem3|
+|---------|-----------|-----|
+|Spatial|||
+|Data|||
+|Material|||
+
