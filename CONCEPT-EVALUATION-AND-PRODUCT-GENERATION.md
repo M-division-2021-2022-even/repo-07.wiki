@@ -9,3 +9,12 @@
 |Score (+)|---|19|27|--|15|
 |Score (-)|----|-14|-5|---|-14|
 |Total |-----| 5| 22 |--|1|
+
+# 5.1 JUSTIFICATION FOR SCORES GIVEN
+|DESIGN NO.| OBJECTIVES | SCORES ALLOCATED | JUSTIFICATION FOR THE SCORE |
+|----------|------------|------------------|-----------------------------|
+|1|Safety|
+| |Ease of use|
+| |Probability|
+| |Use of standard parts|
+| |Cost|
