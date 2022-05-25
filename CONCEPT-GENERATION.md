@@ -32,4 +32,10 @@ Design 2:
 
 ![HRH](https://user-images.githubusercontent.com/105168577/170175287-487ea240-0d4f-4839-b74c-29508589f661.jpg)
 
+Design 3:
+
+![Suresh](https://user-images.githubusercontent.com/105168577/170175514-93ae9dba-2935-4ed1-ba48-94a49ce50dc1.jpeg)
+
+Design 4:
+
 
