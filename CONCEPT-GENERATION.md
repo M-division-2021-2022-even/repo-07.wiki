@@ -25,3 +25,6 @@
 
 # 4.4 Generated Concepts
 Design 1:
+
+![Guru](https://user-images.githubusercontent.com/105168577/170175183-515592d9-30ab-4067-adbd-f12cb767bdf2.jpg)
+
