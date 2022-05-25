@@ -1,4 +1,4 @@
-## PUGH CHART
+# PUGH CHART
 | Design objectives | Weights | Design1 | Design2 | Design3 | Design 4 |
 |-------------|------------|----------|-------|--------|---------|
 |Safety |9|(-)|0|Datum|0|
@@ -10,6 +10,6 @@
 |Score (-)|----|-14|-5|---|-14|
 |Total |-----| 5| 22 |--|1|
 
-# 5.1 JUSTIFICATION FOR SCORES GIVEN
+## 5.1 JUSTIFICATION FOR SCORES GIVEN
 |DESIGN NO.| OBJECTIVES | SCORES ALLOCATED | JUSTIFICATION FOR THE SCORE |
 |----------|------------|------------------|-----------------------------|
