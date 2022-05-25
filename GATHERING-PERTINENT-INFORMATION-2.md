@@ -28,6 +28,8 @@
   2.)Ball clock
 
 ![img2](https://i.ytimg.com/vi/C3cckUkZVhg/maxresdefault.jpg)
+![2022-05-25 (1)](https://user-images.githubusercontent.com/105038163/170173397-4eb93de6-2d8b-4839-a4c0-80bd42f7836d.png)
+
 
 # Main Components: 
         Metal Balls, Rotating arm with motor.
