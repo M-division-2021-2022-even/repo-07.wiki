@@ -21,5 +21,5 @@
 
 
 # 4.3 Morphological chart:
-![2022-05-24 (2)](https://user-images.githubusercontent.com/105038163/170063884-9e746207-a4a1-4caf-a013-d9f130d63e63.png)
+![2022-05-25](https://user-images.githubusercontent.com/105038163/170171204-a010022e-6a0f-48ee-b56d-bd139a2c3e55.png)
 
