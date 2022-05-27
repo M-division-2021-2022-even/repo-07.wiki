@@ -65,4 +65,4 @@ DC Motor
     
 ![image](https://user-images.githubusercontent.com/105038163/170633991-608a4c79-ef57-42ac-8b9e-91016a8868aa.png)
 
-Components required: Stepper Motor, Stepper Drive ,Arduino , FTDI Module, USB Cable 
+Components required: Stepper Motor, Stepper Drive ,Arduino , FTDI Module, USB Cable ,etc.
