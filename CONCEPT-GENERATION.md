@@ -39,4 +39,10 @@ Design 3:
 Design 4:
 ![WhatsApp Image 2022-05-27 at 10 38 11 AM](https://user-images.githubusercontent.com/105038163/170633538-e5935b65-86f8-42b9-b39c-ee97839b4299.jpeg)
 
+Design 5:
+![HRH_1](https://user-images.githubusercontent.com/105168577/170748799-76677625-00c2-4538-be1c-9ae77c6b2341.jpg)
+
+Design 6:
+![HRH_2](https://user-images.githubusercontent.com/105168577/170749131-e046525c-df0b-495b-8aa7-99478ef6faba.jpeg)
+
 
