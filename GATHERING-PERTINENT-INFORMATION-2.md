@@ -6,6 +6,7 @@
          1.)Wall Clock from Sprocket and Chain
          2.)Ball clock
          3.)Propeller LED Clock 
+         4.)Hollow clock with creative way
 
 ***
 
@@ -59,5 +60,9 @@ Switch ,
 PCB,
 Magnet,
 DC Motor
+***
+ 4.)Hollow clock with creative design
+    
+![image](https://user-images.githubusercontent.com/105038163/170633991-608a4c79-ef57-42ac-8b9e-91016a8868aa.png)
 
-
+Components required: Stepper Motor, Stepper Drive ,Arduino , FTDI Module, USB Cable 
