@@ -44,6 +44,9 @@ step:9 Stop.
 
 # 6.3 3-D Model
 
+![Top view](https://user-images.githubusercontent.com/105168577/175892632-5d12db68-dd5d-4ee5-a9e2-f575ffa99683.png)
+![Front view](https://user-images.githubusercontent.com/105168577/175892695-21dfc94c-269f-4540-9712-f25b2fec1faf.png)
+
 # 6.4 Circuit Diagram
 
 ![Screenshot (81)](https://user-images.githubusercontent.com/105168577/175889589-043161db-490c-42db-86b9-a3f61b6835f5.png)
