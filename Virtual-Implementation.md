@@ -1,4 +1,5 @@
 # 6.1 Bill of materials
+
 |SL.NO|Partsname|material with which the part  is made up of|Description about parts|Quantity required|Fabrication process if needed|
 |-------|------|-------|-----|----|-----|
 |1|male to female connectors|----|--|6|---|
@@ -17,8 +18,27 @@
 |14|screws|--|--|4|-|
 |15|Wires|--|--|12|-|
 
-#6.2 Algorithm
+# 6.2 Algorithm
 
-#6.3 3-D Model
+First circle and second circle for minute and third circle for hour.
 
-#6.4 Circuit Diagram
+Step:1 Start
+
+Step:2 ON the button to start stepper motor
+
+step:3 stepper motor starts rotating the first circle which contains 10 divisions 0-9 
+
+step:4 it will rotate for 36 degree and stops for 59 seconds and again it will rotates for 36 degrees and stop for 59 seconds abd the prcess goes on continuing
+
+step5: after completion of one rotation it pushes the second circle with help of 2 teeth and 6 teeth gears
+
+step:6the second circle starts rotating for an angle of 60 degree and stops for 1min 59 sec and again starts rotating for an angle of 60degree and stops for 9 min 59 sec this process goes on.
+
+step:7 after competion of one  roattion of second circle it pushes the third circle with the help of 2 teeth and 12 teeth gears
+
+step:8 the third circle starts rotating for an angle of 30 degree and stops for 58 min 59sec and again starts for an angle of 30 degree and stops for 58 min 59sec this process goes on .
+step9:stop.
+
+# 6.3 3-D Model
+
+# 6.4 Circuit Diagram
