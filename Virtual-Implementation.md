@@ -41,9 +41,10 @@ stops for 58 min 59sec this process goes on.
 step:9 Stop.
 
 # 6.3 3-D Model
-
+## Assembly
 ![Top view](https://user-images.githubusercontent.com/105168577/175892632-5d12db68-dd5d-4ee5-a9e2-f575ffa99683.png)
 ![Front view](https://user-images.githubusercontent.com/105168577/175892695-21dfc94c-269f-4540-9712-f25b2fec1faf.png)
+## Sub-system
 ![Screenshot (84)](https://user-images.githubusercontent.com/105168577/175895345-ea2215b6-664c-41eb-9794-02e96366ee21.png)
 ![Screenshot (85)](https://user-images.githubusercontent.com/105168577/175895393-0ddf8070-7253-4d58-bc2d-5a504da43ff6.png)
 ![Screenshot (86)](https://user-images.githubusercontent.com/105168577/175895490-48607729-8e7a-410b-9254-ba81429b65d6.png)
