@@ -1,8 +1,8 @@
 # 6.1 Bill of materials
 |SL.NO|Partsname|material with which the part  is made up of|Description about parts|Quantity required|Fabrication process if needed|
 |-------|------|-------|-----|----|-----|
-|1|-|----|--|---|---|
-|2|---|---|---|---|---|
+|1|male to female connectors|----|--|6|---|
+|2|male to male connectors|---|---|6|---|
 |3|Casing|foam sheet|--|1|-|
 |4|DC geared motor|--|12V,10rpm|2|-|
 |5|stepper motor|--| -|1 |-|
