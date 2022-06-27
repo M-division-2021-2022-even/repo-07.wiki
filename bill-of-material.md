@@ -1,0 +1,17 @@
+|SL.NO|Partsname|material with which the part  is made up of|Description about parts|Quantity required|Fabrication process if needed|
+|-------|------|-------|-----|----|-----|
+|1|--|----|--|---|---|
+|2|---|---|---|---|---|
+|3|Hill climber|acrylic sheet|--|1|-|
+|4|DC geared motor|--|12V,10rpm|2|-|
+|5|stepper motor|--| -|1 |-|
+|6|clamp|foam sheet|  -|1|-|
+|7|sensor|--|--|1|--|
+|8|Relay module|--|--|1|-|
+|9|Servo motor|--|--|1|-|
+|10|Bread board|--|--|1|-|
+|11|Button|--|--|1|-|
+|12|Regulator|-|-|2|-|
+|13|Gears|acrylic sheet|made of - no of teeth|3|-|
+|14|screws|--|--|4|-|
+|15|Wires|--|--|12|-|
