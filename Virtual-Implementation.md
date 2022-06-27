@@ -26,11 +26,11 @@ Step:1 Start
 
 Step:2 ON the button to start stepper motor
 
-step:3 stepper motor starts rotating the first circle which contains 10 divisions 0-9 
+step:3 Stepper motor starts rotating the first circle which contains 10 divisions 0-9 
 
-step:4 it will rotate for 36 degree and stops for 59 seconds and again it will rotates for 36 degrees and stop for 59 seconds and the process goes on.
+step:4 It will rotate for 36 degree and stops for 59 seconds and again it will rotates for 36 degrees and stop for 59 seconds and the process goes on.
 
-step:5 after completion of one rotation it pushes the second circle with help of 2 teeth and 6 teeth gears
+step:5 After completion of one rotation it pushes the second circle with help of 2 teeth and 6 teeth gears
 
 step:6 The second circle starts rotating for an angle of 60 degree and stops for 1min 59 sec and again starts rotating for an angle 
 of 60 degree and stops for 9 min 59 sec this process goes on.
