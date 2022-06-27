@@ -3,7 +3,7 @@
 |-------|------|-------|-----|----|-----|
 |1|--|----|--|---|---|
 |2|---|---|---|---|---|
-|3|Hill climber|acrylic sheet|--|1|-|
+|3|Casing|foam sheet|--|1|-|
 |4|DC geared motor|--|12V,10rpm|2|-|
 |5|stepper motor|--| -|1 |-|
 |6|clamp|foam sheet|  -|1|-|
