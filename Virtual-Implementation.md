@@ -1,7 +1,7 @@
 # 6.1 Bill of materials
 |SL.NO|Partsname|material with which the part  is made up of|Description about parts|Quantity required|Fabrication process if needed|
 |-------|------|-------|-----|----|-----|
-|1|--|----|--|---|---|
+|1|-|----|--|---|---|
 |2|---|---|---|---|---|
 |3|Casing|foam sheet|--|1|-|
 |4|DC geared motor|--|12V,10rpm|2|-|
