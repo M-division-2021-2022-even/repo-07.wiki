@@ -5,18 +5,16 @@
 |1|male to female connectors|----|--|6|---|
 |2|male to male connectors|---|---|6|---|
 |3|Casing|foam sheet|--|1|-|
-|4|DC geared motor|--|12V,10rpm|2|-|
-|5|stepper motor|--| -|1 |-|
-|6|clamp|foam sheet|  -|1|-|
-|7|sensor|--|--|1|--|
-|8|Relay module|--|--|1|-|
-|9|Servo motor|--|--|1|-|
-|10|Bread board|--|--|1|-|
-|11|Button|--|--|1|-|
-|12|Regulator|-|-|2|-|
-|13|Gears|acrylic sheet|made of  2,6,12 no of teeth|4|-|
-|14|screws|--|--|4|-|
-|15|Wires|--|--|12|-|
+|4|stepper motor|--| -|1 |-|
+|5|clamp|foam sheet|  -|1|-|
+|6|sensor|--|--|1|--|
+|7|Relay module|--|--|1|-|
+|8|Bread board|--|--|1|-|
+|9|Button|--|--|1|-|
+|10|Rotator|-|-|2|-|
+|11|Gears|acrylic sheet|made of  2,6,12 no of teeth|4|-|
+|12|screws|--|--|4|-|
+|13|Wires|--|--|12|-|
 
 # 6.2 Algorithm
 
