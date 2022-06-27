@@ -1,4 +1,4 @@
-# Bill of materials
+# 6.1 Bill of materials
 |SL.NO|Partsname|material with which the part  is made up of|Description about parts|Quantity required|Fabrication process if needed|
 |-------|------|-------|-----|----|-----|
 |1|--|----|--|---|---|
@@ -16,3 +16,9 @@
 |13|Gears|acrylic sheet|made of - no of teeth|3|-|
 |14|screws|--|--|4|-|
 |15|Wires|--|--|12|-|
+
+#6.2 Algorithm
+
+#6.3 3-D Model
+
+#6.4 Circuit Diagram
