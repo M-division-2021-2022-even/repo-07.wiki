@@ -13,7 +13,7 @@
 |10|Bread board|--|--|1|-|
 |11|Button|--|--|1|-|
 |12|Regulator|-|-|2|-|
-|13|Gears|acrylic sheet|made of - no of teeth|3|-|
+|13|Gears|acrylic sheet|made of  2,6,12 no of teeth|4|-|
 |14|screws|--|--|4|-|
 |15|Wires|--|--|12|-|
 
