@@ -47,6 +47,8 @@ step:9 Stop.
 ![Top view](https://user-images.githubusercontent.com/105168577/175892632-5d12db68-dd5d-4ee5-a9e2-f575ffa99683.png)
 ![Front view](https://user-images.githubusercontent.com/105168577/175892695-21dfc94c-269f-4540-9712-f25b2fec1faf.png)
 ![Screenshot (41)](https://user-images.githubusercontent.com/105209410/175893834-2e9fdd27-73c6-43e8-8a88-b2d62cf4c370.png)
+![Screenshot (40)](https://user-images.githubusercontent.com/105209410/175893913-53bbe09b-4dbc-4c15-8924-63d6759957e0.png)
+
 
 
 # 6.4 Circuit Diagram
