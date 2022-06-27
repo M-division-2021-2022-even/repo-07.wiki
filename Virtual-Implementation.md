@@ -44,7 +44,6 @@ step:9 Stop.
 
 ![Top view](https://user-images.githubusercontent.com/105168577/175892632-5d12db68-dd5d-4ee5-a9e2-f575ffa99683.png)
 ![Front view](https://user-images.githubusercontent.com/105168577/175892695-21dfc94c-269f-4540-9712-f25b2fec1faf.png)
-![Screenshot (40)](https://user-images.githubusercontent.com/105209410/175893913-53bbe09b-4dbc-4c15-8924-63d6759957e0.png)
 ![Screenshot (84)](https://user-images.githubusercontent.com/105168577/175895345-ea2215b6-664c-41eb-9794-02e96366ee21.png)
 ![Screenshot (85)](https://user-images.githubusercontent.com/105168577/175895393-0ddf8070-7253-4d58-bc2d-5a504da43ff6.png)
 ![Screenshot (86)](https://user-images.githubusercontent.com/105168577/175895490-48607729-8e7a-410b-9254-ba81429b65d6.png)
